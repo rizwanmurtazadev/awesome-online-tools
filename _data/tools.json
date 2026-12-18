@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "WhiskerAndBark Puppy Weight Calculator",
+    "url": "https://whiskerandbark.com/puppy-weight-calculator/",
+    "description": "Estimates a puppy's adult weight range from its age, current weight and expected size group, in pounds or kilograms.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
