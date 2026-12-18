@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "Upcali",
+    "url": "https://upcali.com/",
+    "description": "Free DIY material calculators for concrete, gravel and home projects (UK/US units).",
+    "category": "DIY Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
