@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "Teefz Dental Gold Value Calculator",
+    "url": "https://teefz.com/dental-gold-value-calculator/",
+    "description": "Estimates the gold value of a loose dental crown or bridge from its weight, purity and current gold price.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
