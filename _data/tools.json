@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "FlourScout Grams to Cups",
+    "url": "https://flourscout.com/grams-to-cups/",
+    "description": "Converts grams to US cups, tablespoons and millilitres for flour, sugar, butter and other baking ingredients by ingredient density.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
