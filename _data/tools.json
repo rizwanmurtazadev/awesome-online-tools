@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "TopPropertyNews Shared Ownership Calculator",
+    "url": "https://toppropertynews.com/uk/calculators/shared-ownership-calculator/",
+    "description": "Adds up mortgage, rent and service charge for a shared ownership home in England to show one monthly cost.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
